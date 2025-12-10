@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/fonts.css" />
+
+  <title>Dawn Winery Cafe</title>
+</head>
+
+<body class=>
+    <header
+        class="flex flex-col gap-4 p-8 justify-center items-center shadow-2xl bg-linear-to-b from-[#322626] to-[#F5F5DC]  md:gap-16 md: xl:gap-24 xl:flex-row xl:justify-center xl:pr-36 2xl:pr-52 2xl:gap-60">
+        <div class="flex flex-row gap-8 text-white group 2xl:gap-16">
+            <a href="index.html"
+                class="transition-opacity duration-300 group-hover:opacity-40 hover:opacity-100">HOME</a>
+            <a href="about.html"
+                class="transition-opacity duration-300 group-hover:opacity-40 hover:opacity-100">ABOUT</a>
+            <a href="galery.html"
+                class="transition-opacity duration-300 group-hover:opacity-40 hover:opacity-100">GALLERY</a>
+        </div>
+        <div class="imperial-script text-5xl text-white font-bold md:text-4xl md:text-center">
+            Dawn Winery Cafe
+        </div>
+        <button
+            class="bg-yellow-600 hover:bg-yellow-700 animate-bounce text-white hover:text-emerald-500 font-bold py-2 px-4 rounded-xl cursor-pointer ">
+            Order
+        </button>
+    </header>
+
+  <section>
+    <div
+      class="flex justify-end text-center bg-cover bg-center h-20 shadow-2xl border-b border-gray-200 md:justify-center xl:h-80"
+      style="background-image: url('img/banner.jpg')">
+      <div
+        class="cutive text-red-700 animate-color-cycle text-shadow-lg items-end h-20 w-40 mr-10 md:w-fit md:content-center md:text-2xl md:pl-92 xl:text-3xl xl:ml-40 xl:my-32 2xl:text-6xl 2xl:ml-76">
+        Let's espresso our feelings at the cafe
+      </div>
+    </div>
+  </section>
+
+  <nav
+    class="flex flex-row p-4 gap-8 justify-center group md:justify-between xl:justify-center xl:gap-32 2xl:justify-center sticky top-0 z-50 bg-linear-to-b from-[#f7f3e8]/90 to-[#f1e9d2]/90 backdrop-blur border-b border-[#dbcbb0]">
+    <a href="#mostpopular"
+      class="text-black font-semibold text-xl transition-opacity duration-300 group-hover:opacity-40 hover:opacity-100 2xl:text-4xl">Most
+      Popular</a>
+    <a href="#drinks"
+      class="text-black font-semibold text-xl transition-opacity duration-300 group-hover:opacity-40 hover:opacity-100 2xl:text-4xl">Drinks</a>
+    <a href="#food"
+      class="text-black font-semibold text-xl transition-opacity duration-300 group-hover:opacity-40 hover:opacity-100 2xl:text-4xl">Food</a>
+  </nav>
+
+  <h3 class="text-2xl font-bold m-8 lg:w-fit lg:h-fit lg:ml xl:ml-60 2xl:ml-130 gradient-text">
+    Most Popular
+  </h3>
+
+  <section id="mostpopular"
+    class="grid grid-cols-1 m-8 gap-16 md:grid-cols-2 lg:w-fit lg:h-fit lg:ml xl:ml-60 2xl:ml-130">
+    <div class="flex flex-col h-fit text-start gap- pb-4 border-b border-gray-200 lg:w-96 lg:h-fit">
+      <div class="h-40">
+        <h6 class="font-semibold text-xl font-serif">Latte</h6>
+        <p class="transition-opacity duration-300 hover:opacity-60 text-justify cutive">
+          A single shot of house-blend espresso with whole steamed milk, 10/14
+          oz.
+        </p>
+        <p>Rp. 25.000</p>
+      </div>
+      <img src="img/latte.jpg" class="h-40 w-40 rounded-2xl mx-auto" />
+    </div>
+
+    <div class="flex flex-col h-fit text-start gap-4 pb-4 border-b border-gray-200 lg:w-96 lg:h-fit">
+      <div class="h-40">
+        <h6 class="font-semibold text-xl font-serif">Iced Matcha Latte</h6>
+        <p class="transition-opacity duration-300 hover:opacity-60 text-justify cutive">
+          Sweetened premium Japanese matcha powder whisked with your choice of
+          cold milk, 16/20 oz
+        </p>
+        <p>Rp. 35.000</p>
+      </div>
+      <img src="img/Iced Matcha Latte.jpg" class="h-40 w-40 rounded-2xl mx-auto" />
+    </div>
+
+    <div class="flex flex-col h-fit text-start gap-4 pb-4 border-b border-gray-200 lg:w-96 lg:h-fit">
+      <div class="h-40">
+        <h6 class="font-semibold text-xl font-serif">Cappuccino</h6>
+        <p class="transition-opacity duration-300 hover:opacity-60 text-justify cutive">
+          A double shot of espresso evenly balanced with steamed milk and
+          thick, velvety foam, 8/12 oz
+        </p>
+        <p>Rp. 20.000</p>
+      </div>
+      <img src="img/capu.jpg" class="h-40 w-40 rounded-2xl mx-auto" />
+    </div>
+
+    <div class="flex flex-col h-fit text-start gap-4 pb-4 border-b border-gray-200 lg:w-96 lg:h-fit">
+      <div class="h-40">
+        <h6 class="font-semibold text-xl font-serif">Matcha Latte</h6>
+        <p class="transition-opacity duration-300 hover:opacity-60 text-justify cutive">
+          High-quality Japanese matcha powder whisked into your choice of
+          smooth, steamed milk, 12/16 oz
+        </p>
+        <p>Rp. 25.000</p>
+      </div>
+      <img src="img/macca.webp" class="h-40 w-40 rounded-2xl mx-auto" />
+    </div>
+  </section>
+
+  <h3 class="text-2xl font-bold ml-8 mt-16 lg:w-fit lg:h-fit lg:ml xl:ml-60 2xl:ml-130">
+    Drinks
+  </h3>
+
+  <section id="drinks" class="grid grid-cols-1 m-8 gap-16 md:grid-cols-2 lg:w-fit lg:h-fit lg:ml xl:ml-60 2xl:ml-130">
+    <div class="flex flex-col h-fit text-start gap-4 pb-4 border-b border-gray-200 lg:w-96 lg:h-fit">
+      <div class="h-40">
+        <h6 class="font-semibold text-xl font-serif">Flash Brew</h6>
+        <p class="transition-opacity duration-300 hover:opacity-60 text-justify cutive">
+          Japanese-style iced coffee brewed hot and immediately flash-chilled
+          over ice, delivering a cleaner, brighter flavor profile, 16 oz
+        </p>
+        <p>Rp. 15.000</p>
+      </div>
+      <img src="img/Flash Brew.webp" class="h-40 w-40 rounded-2xl mx-auto" />
+    </div>
+
+    <div class="flex flex-col h-fit text-start gap-4 pb-4 border-b border-gray-200 lg:w-96 lg:h-fit">
+      <div class="h-40">
+        <h6 class="font-semibold text-xl font-serif">Nitro Brew</h6>
+        <p class="transition-opacity duration-300 hover:opacity-60 text-justify cutive">
+          Sweetened premium Japanese matcha powder whisked with your choice of
+          cold milk, 16/20 oz
+        </p>
+        <p>Rp. 65.000</p>
+      </div>
+      <img src="img/Nitro Brew.webp" class="h-40 w-40 rounded-2xl mx-auto" />
+    </div>
+
+    <div class="flex flex-col h-fit text-start gap-4 pb-4 border-b border-gray-200 lg:w-96 lg:h-fit">
+      <div class="h-40">
+        <h6 class="font-semibold text-xl font-serif">Hot Drip Coffee</h6>
+        <p class="transition-opacity duration-300 hover:opacity-60 text-justify cutive">
+          Our daily selection of freshly brewed, single-origin coffee, perfect
+          for a quick and comforting cup, 12/16 oz
+        </p>
+        <p>Rp. 20.000</p>
+      </div>
+      <img src="img/Hot Drip Coffee.webp" class="h-40 w-40 rounded-2xl mx-auto" />
+    </div>
+
+    <div class="flex flex-col h-fit text-start gap-4 pb-4 border-b border-gray-200 lg:w-96 lg:h-fit">
+      <div class="h-40">
+        <h6 class="font-semibold text-xl font-serif">ice tea lemon</h6>
+        <p class="transition-opacity duration-300 hover:opacity-60 text-justify cutive">
+          Freshly brewed black tea served chilled over ice with a bright
+          squeeze of natural lemon juice and a touch of simple syrup, 16 oz
+        </p>
+        <p>Rp. 25.000</p>
+      </div>
+      <img src="img/ice tea lemon.jpg" class="h-40 w-40 rounded-2xl mx-auto" />
+    </div>
+  </section>
+
+  <h3 class="text-2xl font-bold ml-8 mt-16 lg:w-fit lg:h-fit lg:ml xl:ml-60 2xl:ml-130">
+    Food
+  </h3>
+
+  <section id="food" class="grid grid-cols-1 m-8 gap-16 md:grid-cols-2 lg:w-fit lg:h-fit lg:ml xl:ml-60 2xl:ml-130">
+    <div class="flex flex-col h-fit text-start gap-4 pb-4 border-b border-gray-200 lg:w-96 lg:h-fit">
+      <div class="h-40">
+        <h6 class="font-semibold text-xl font-serif">
+          Cream Cheese Funfetti Cookie
+        </h6>
+        <p class="transition-opacity duration-300 hover:opacity-60 text-justify cutive">
+          Soft and thick sugar cookie base mixed with vibrant funfetti
+          sprinkles, baked around a rich, tangy cream cheese filling
+        </p>
+        <p>Rp. 30.000</p>
+      </div>
+      <img src="img/Cream Cheese Funfetti Cookie.jpg" class="h-40 w-40 rounded-2xl mx-auto" />
+    </div>
+
+    <div class="flex flex-col h-fit text-start gap-4 pb-4 border-b border-gray-200 lg:w-96 lg:h-fit">
+      <div class="h-40">
+        <h6 class="font-semibold text-xl font-serif">
+          Blueberry Maple Muffin
+        </h6>
+        <p class="transition-opacity duration-300 hover:opacity-60 text-justify cutive">
+          A tender, moist muffin generously studded with plump, juicy
+          blueberries and sweetened with a subtle drizzle of pure maple syrup
+        </p>
+        <p>Rp. 50.000</p>
+      </div>
+      <img src="img/Blueberry Maple Muffin.jpg" class="h-40 w-40 rounded-2xl mx-auto" />
+    </div>
+
+    <div class="flex flex-col h-fit text-start gap-4 pb-4 border-b border-gray-200 lg:w-96 lg:h-fit">
+      <div class="h-40">
+        <h6 class="font-semibold text-xl font-serif">Honey Butter Scone</h6>
+        <p class="transition-opacity duration-300 hover:opacity-60 text-justify cutive">
+          A flaky and tender scone, lightly sweetened and brushed with a warm
+          glaze of real honey and melted butter, perfect for dipping
+        </p>
+        <p>Rp. 70.000</p>
+      </div>
+      <img src="img/Honey Butter Scone.webp" class="h-40 w-40 rounded-2xl mx-auto" />
+    </div>
+
+    <div class="flex flex-col h-fit text-start gap-4 pb-4 border-b border-gray-200 lg:w-96 lg:h-fit">
+      <div class="h-40">
+        <h6 class="font-semibold text-xl font-serif">
+          Cinnamon Sugar Morning Bun
+        </h6>
+        <p class="transition-opacity duration-300 hover:opacity-60 text-justify cutive">
+          Flaky croissant dough rolled with brown butter and cinnamon sugar,
+          finished with a bright dusting of crystalized sugar
+        </p>
+        <p>Rp. 40.000</p>
+      </div>
+      <img src="img/Cinnamon Sugar Morning Bun.jpeg" class="h-40 w-40 rounded-2xl mx-auto" />
+    </div>
+  </section>
+
+  <footer class="mt-16">
+    <div
+      class="bg-amber-50 text-stone-800 py-10 px-6 grid grid-cols-1 md:grid-cols-3 gap-10 lg:px-32 2xl:px-80 text-center">
+      <div class="space-y-2 leading-relaxed">
+        <p class="font-semibold">CONTACT US</p>
+        <p>123 Dawn Winery Cafe, Brewtown, CA 90210</p>
+        <p>(555) 123-4567</p>
+        <p>hello@dawnwinerycafe.com</p>
+      </div>
+
+      <div class="space-y-2 leading-relaxed text-center md:text-center">
+        <p class="font-semibold">HOURS</p>
+        <p>Monday - Friday: 10:00 AM - 22:00 PM</p>
+        <p>Saturday - Sunday: 09:00 AM - 21:00 PM</p>
+      </div>
+
+      <div class="flex flex-col items-center gap-4">
+        <p class="font-semibold">FOLLOW US</p>
+        <div class="flex gap-4 text-2xl">
+          <a href="#" class="hover:opacity-70 text-blue-600"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" class="hover:opacity-70 text-pink-600"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="hover:opacity-70 text-sky-500"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" class="hover:opacity-70 text-red-600"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="bg-amber-300 text-amber-900 text-center py-6 text-2xl imperial-script">
+      © 2025 Dawn Winery Cafe
+    </div>
+  </footer>
+</body>
+
+</html>
